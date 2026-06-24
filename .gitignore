@@ -1,0 +1,42 @@
+# PlatformIO / embedded
+**/.pio/
+.pio/
+.pioenvs/
+.piolibdeps/
+**/.pio/build/
+**/.pio/libdeps/
+*.map
+
+# Qt / CMake builds
+build/
+build-*/
+Release_*/
+Debug_*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.autosave
+*_autogen/
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+
+# IDE
+.vscode/
+.idea/
+*.user
+*.pro.user
+
+# Docker / packaging artifacts
+output/
+.ccache/
+*.rpm
+
+# OS
+.DS_Store
+Thumbs.db
+*~
+
+# Logs
+*.log

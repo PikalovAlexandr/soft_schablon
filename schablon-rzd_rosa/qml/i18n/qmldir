@@ -1,0 +1,2 @@
+module RzdI18n
+singleton Strings 1.0 Strings.qml

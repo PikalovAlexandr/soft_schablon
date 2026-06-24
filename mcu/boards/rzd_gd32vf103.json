@@ -1,0 +1,25 @@
+{
+  "build": {
+    "core": "gd32vf103",
+    "cpu": "rv32imac",
+    "f_cpu": "108000000L",
+    "mcu": "GD32VF103CBT6",
+    "hwids": [["0x0403", "0x6010"]],
+    "variant": "GD32VF103CBT6"
+  },
+  "debug": {
+    "default_tools": ["sipeed-rv-debugger"],
+    "jlink_device": "GD32VF103CB",
+    "openocd_target": "gd32vf103.cfg",
+    "svd_path": "GD32VF103.svd"
+  },
+  "frameworks": ["gd32vf103-sdk"],
+  "name": "RZD GD32VF103 Target (Longan-compatible pinout)",
+  "upload": {
+    "maximum_ram_size": 32768,
+    "maximum_size": 131072,
+    "protocol": "sipeed-rv-debugger"
+  },
+  "url": "https://longan.sipeed.com/",
+  "vendor": "RZD Template"
+}

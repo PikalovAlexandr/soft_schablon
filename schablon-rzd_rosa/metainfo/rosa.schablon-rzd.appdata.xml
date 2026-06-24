@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component type="desktop-application">
+  <id>rosa.schablon-rzd</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>Proprietary</project_license>
+  <content_rating type="oars-1.1"/>
+
+  <name>RZD PTA Template</name>
+  <name xml:lang="en">RZD PTA Template</name>
+  <name xml:lang="ru">Шаблон РЖД PTA</name>
+
+  <summary>RZD PTA instrument template client</summary>
+  <summary xml:lang="en">RZD PTA instrument template client</summary>
+  <summary xml:lang="ru">Клиент шаблона прибора РЖД PTA</summary>
+
+  <developer_name>Infosignal</developer_name>
+
+  <description>
+    <p>Qt/QML client for RZD PTA instrument template (JSON measurements over Wi-Fi, Bluetooth, USB in debug).</p>
+    <p xml:lang="ru">Клиент шаблона прибора РЖД PTA: отображение дисплея прибора, измерения KTR/BAT/акселерометр.</p>
+  </description>
+
+  <recommends>
+    <control>pointing</control>
+    <control>keyboard</control>
+    <control>touch</control>
+    <control>bluetooth</control>
+  </recommends>
+  <requires>
+    <display_length compare="ge">360</display_length>
+  </requires>
+  <categories>
+    <category>Utility</category>
+    <category>KDE</category>
+  </categories>
+  <provides>
+    <binary>schablon-rzd_rosa</binary>
+    <binary>schablon-rzd_rosa-launch</binary>
+  </provides>
+  <url type="homepage">https://developer.rosa.ru/</url>
+  <releases>
+    <release version="0.1.0" date="2026-06-24"/>
+  </releases>
+</component>

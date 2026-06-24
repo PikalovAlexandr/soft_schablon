@@ -1,0 +1,3 @@
+module RzdTheme
+singleton Theme 1.0 Theme.qml
+singleton Colors 1.0 ColorConstants.qml

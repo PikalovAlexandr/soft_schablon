@@ -1,0 +1,20 @@
+[Desktop Entry]
+Name=Шаблон РЖД PTA
+Name[en_US]=RZD PTA Template
+Name[ru]=Шаблон РЖД PTA
+
+Comment=RZD PTA instrument template client
+Comment[en_US]=RZD PTA instrument template client
+Comment[ru]=Клиент шаблона прибора РЖД PTA
+
+Version=1.0
+Exec=schablon-rzd_rosa-launch --kiosk
+Icon=rosa.schablon-rzd
+Type=Application
+Terminal=false
+Categories=Qt;KDE;Utility;
+Keywords=rzd;pta;instrument;rosa;
+Keywords[en_US]=rzd;pta;instrument;rosa;
+Keywords[ru]=ржд;pta;прибор;rosa;
+
+X-KDE-FormFactor=desktop;tablet;handset;

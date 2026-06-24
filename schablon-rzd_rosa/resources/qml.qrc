@@ -1,0 +1,22 @@
+<RCC>
+    <qresource prefix="/">
+        <file alias="qml/Root.qml">../qml/Root.qml</file>
+        <file alias="qml/theme/Theme.qml">../qml/theme/Theme.qml</file>
+        <file alias="qml/theme/ColorConstants.qml">../qml/theme/ColorConstants.qml</file>
+        <file alias="qml/theme/qmldir">../qml/theme/qmldir</file>
+        <file alias="qml/i18n/Strings.qml">../qml/i18n/Strings.qml</file>
+        <file alias="qml/i18n/qmldir">../qml/i18n/qmldir</file>
+        <file alias="qml/components/RzdButton.qml">../qml/components/RzdButton.qml</file>
+        <file alias="qml/components/RzdComboBox.qml">../qml/components/RzdComboBox.qml</file>
+        <file alias="qml/components/DeviceDisplay.qml">../qml/components/DeviceDisplay.qml</file>
+        <file alias="qml/components/StatusBar.qml">../qml/components/StatusBar.qml</file>
+        <file alias="qml/components/AnalogGauge.qml">../qml/components/AnalogGauge.qml</file>
+        <file alias="qml/components/TrackWidthIndicator.qml">../qml/components/TrackWidthIndicator.qml</file>
+        <file alias="qml/components/TrendGraph.qml">../qml/components/TrendGraph.qml</file>
+        <file alias="qml/components/ConnectionSheet.qml">../qml/components/ConnectionSheet.qml</file>
+        <file alias="qml/components/FloatingButton.qml">../qml/components/FloatingButton.qml</file>
+        <file alias="qml/screens/InstrumentPage.qml">../qml/screens/InstrumentPage.qml</file>
+        <file alias="qml/screens/ConnectionPanel.qml">../qml/screens/ConnectionPanel.qml</file>
+        <file alias="qml/screens/MainView.qml">../qml/screens/MainView.qml</file>
+    </qresource>
+</RCC>
